@@ -4,7 +4,7 @@ from collections import deque
 import numpy as np
 
 # Tracking iterations for summary analysis
-SUMMARY_INTERVAL = 50
+SUMMARY_INTERVAL = 100
 
 
 class MetricsTracker:
